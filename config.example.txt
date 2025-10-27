@@ -1,0 +1,13 @@
+# Google Places API Configuration
+# Copy this to a file named .env and fill in your API key
+
+GOOGLE_PLACES_API_KEY=your_api_key_here
+
+# Riga Center Coordinates
+RIGA_CENTER_LAT=56.9496
+RIGA_CENTER_LNG=24.1052
+
+# Search radius in meters (max 50000 for Places API)
+SEARCH_RADIUS=50000
+
+
